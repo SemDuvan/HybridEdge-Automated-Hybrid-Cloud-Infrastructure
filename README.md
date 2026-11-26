@@ -1,4 +1,4 @@
-# ke02-2526-KD-groep03-DBF_Infra
+# HybridEdge – Automated Hybrid Cloud Infrastructure
 
 Dit is de repository voor het hybride cloud homelab project van **Groep 03** voor de casus **KE02 Automation**.
 
